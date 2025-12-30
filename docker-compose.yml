@@ -1,0 +1,7 @@
+services:
+  app:
+    build: .
+    container_name: ocr-app
+    network_mode: host
+    restart: unless-stopped
+
